@@ -9,7 +9,7 @@
 
 Un componente custom per Home Assistant che gestisce configurazioni dinamiche con valori che cambiano automaticamente in base a regole temporali e orarie con sistema avanzato di priorità.
 
-> ### 🆕 Novità 2.3.9 — Widget per la dashboard
+> ### 🆕 Novità 3.0 — Widget per la dashboard
 > - **[Widget Auto/Manuale](#widget-automanuale)** (`mia-config-widget`): forza a mano un valore da qualunque dashboard per un tempo a scelta (30 min, fino alle 22:00, fino al prossimo cambio automatico…), poi torna da solo in automatico. Formati riga, riquadro e card completa.
 > - **[Forzatura temporanea di entità qualsiasi](#forzatura-temporanea-di-entità-qualsiasi)** (`mia-config-entity-widget`): accendi una luce, alza il termostato o apri una tapparella per un certo tempo; alla scadenza Mia Config rimette il valore di prima, anche dopo un riavvio.
 > - **[Scorciatoie override](#scorciatoie-override)** (`mia-config-shortcuts`): override a tempo con un tocco.

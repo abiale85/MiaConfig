@@ -1,12 +1,12 @@
 # 📋 Changelog - Mia Config
 
-## v2.3.10-beta.1 - November 24, 2026 🧪
+## v3.0.0 - November 30, 2026 🚀 Widget Auto/Manuale, forzatura entità e assistente
 
-### 🐛 Correzioni
+Release maggiore: raccoglie tutte le novità della 2.3.9 (21 novembre 2026) e le correzioni della 2.3.10-beta.1.
+
+### 🐛 Correzioni (dalla 2.3.10-beta.1)
 - Widget: "da X" (da quanto tempo c'è il valore corrente) non si azzera più al riavvio di Home Assistant: il tempo reale si ricava dallo storico (ultimi 30 giorni), ignorando i riavvii e gli stati `unavailable`/`unknown`.
 - Widget riga: interruttore acceso in automatico con pallino e bordo blu (in manuale restano i colori classici).
-
-## v2.3.9 - November 21, 2026 🛠️ Widget Auto/Manuale e forzatura entità
 
 ### ✨ Nuove funzionalità
 - Widget Lovelace unico `mia-config-widget` in tre formati (riga, riquadro, card completa) con tipo di controllo dedotto automaticamente; editor visuale incluso.

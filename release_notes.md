@@ -1,4 +1,10 @@
-## v2.3.9 - 21 Novembre 2026 🛠️ Widget Auto/Manuale e forzatura entità
+## v3.0.0 - 30 Novembre 2026 🚀 Widget Auto/Manuale, forzatura entità e assistente
+
+Release maggiore: raccoglie tutte le novità della 2.3.9 (21 novembre 2026) e le correzioni della 2.3.10-beta.1.
+
+### 🐛 Correzioni (dalla 2.3.10-beta.1)
+- Widget: "da X" (da quanto tempo c'è il valore corrente) non si azzera più al riavvio di Home Assistant: il tempo reale si ricava dallo storico (ultimi 30 giorni), ignorando i riavvii e gli stati `unavailable`/`unknown`.
+- Widget riga: interruttore acceso in automatico con pallino e bordo blu (in manuale restano i colori classici).
 
 ### ✨ Nuove funzionalità
 - Widget Lovelace unico `mia-config-widget` in tre formati (riga, riquadro, card completa) con tipo di controllo dedotto automaticamente; editor visuale incluso.

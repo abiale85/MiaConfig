@@ -9,7 +9,7 @@
 
 A custom component for Home Assistant that manages dynamic configurations with values that automatically change based on temporal and time rules with an advanced priority system.
 
-> ### 🆕 New in 2.3.9 — Dashboard widgets
+> ### 🆕 New in 3.0 — Dashboard widgets
 > - **[Auto/Manual widget](#automanual-widget)** (`mia-config-widget`): manually force a value from any dashboard for a chosen time (30 min, until 22:00, until the next automatic change…), then it goes back to automatic on its own. Row, tile and full card layouts.
 > - **[Temporary override of any entity](#temporary-override-of-any-entity)** (`mia-config-entity-widget`): turn on a light, raise the thermostat or open a cover for a while; when it expires Mia Config restores the previous value, even across restarts.
 > - **[Override shortcuts](#override-shortcuts)** (`mia-config-shortcuts`): timed overrides with one tap.
