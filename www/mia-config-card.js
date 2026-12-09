@@ -1959,9 +1959,25 @@ class MiaConfigCard extends HTMLElement {
                 return;
             }
             
+            // Valore effettivo in questo momento: lo stato del sensore della configurazione
+            // (il valore standard può essere sostituito da programmazioni, override o forzature)
+            const selectedEntry = this.getSelectedEntryId();
+            const currentValues = {};
+            for (const state of Object.values(this._hass.states)) {
+                if (!MiaConfigCard.isConfigSensor(state)) continue;
+                if (selectedEntry && state.attributes.entry_id !== selectedEntry) continue;
+                currentValues[state.attributes.setup_name] = state.state;
+            }
+            const escape = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
             let options = '<option value="">-- Seleziona configurazione --</option>';
             for (const config of standardConfigs) {
-                options += `<option value="${config.name}">${config.name} (attuale: ${config.value})</option>`;
+                const current = currentValues[config.name];
+                const label = current === undefined || current === 'unavailable' || current === 'unknown'
+                    ? `standard: ${config.value}`
+                    : String(current) === String(config.value)
+                        ? `attuale: ${current}`
+                        : `attuale: ${current} · standard: ${config.value}`;
+                options += `<option value="${escape(config.name)}">${escape(config.name)} (${escape(label)})</option>`;
             }
             
             if (scheduleSelect) scheduleSelect.innerHTML = options;

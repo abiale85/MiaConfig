@@ -1,3 +1,8 @@
+## v3.0.1 - 9 Dicembre 2026 🐛 Valore attuale nei form di setup
+
+### 🐛 Correzioni
+- Form di setup (programmazione, a tempo, condizionale): nel menu delle configurazioni l'etichetta "attuale" mostrava il valore standard invece di quello in vigore. Ora mostra il valore effettivo del sensore e, se diverso, anche lo standard (es. `attuale: sera · standard: giorno`).
+
 ## v3.0.0 - 30 Novembre 2026 🚀 Widget Auto/Manuale, forzatura entità e assistente
 
 Release maggiore: raccoglie tutte le novità della 2.3.9 (21 novembre 2026) e le correzioni della 2.3.10-beta.1.
